@@ -20,7 +20,7 @@ client = genai.Client(api_key=api_key)
 
 with st.sidebar:
     st.header("⚙️ Model Settings")
-    model_name = st.selectbox("Model", ["gemini-2.5-flash", "gemini-2.5-flash-lite"])
+    model_name = st.selectbox("Model", ["gemini-3.5-flash-lite", "gemini-3.5-flash-lite-lite"])
     system_prompt = st.text_area(
         "Custom System Instructions",
         value="You are a helpful, concise, and accurate AI assistant.",
